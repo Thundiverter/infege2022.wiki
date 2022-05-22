@@ -6,3 +6,5 @@
 * [Задание 15](https://github.com/Thundiverter/infege2022/wiki/Задание-15)
 * [Задание 16](https://github.com/Thundiverter/infege2022/wiki/Задание-16)
 * [Задание 23](https://github.com/Thundiverter/infege2022/wiki/Задание-23)
+* [Задание 24](https://github.com/Thundiverter/infege2022/wiki/Задание-24)
+* [Задание 25](https://github.com/Thundiverter/infege2022/wiki/Задание-25)
